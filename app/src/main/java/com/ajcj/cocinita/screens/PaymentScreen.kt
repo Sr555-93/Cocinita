@@ -1,4 +1,4 @@
-package com.ajcj.cocinita.ui.theme
+package com.ajcj.cocinita.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
